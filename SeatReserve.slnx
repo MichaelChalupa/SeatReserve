@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SeatReserve.Api/SeatReserve.Api.csproj" />
+    <Project Path="src/SeatReserve.Application/SeatReserve.Application.csproj" />
+    <Project Path="src/SeatReserve.Domain/SeatReserve.Domain.csproj" />
+    <Project Path="src/SeatReserve.Infrastructure/SeatReserve.Infrastructure.csproj" />
+  </Folder>
+</Solution>
